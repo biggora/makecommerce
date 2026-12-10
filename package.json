@@ -1,6 +1,6 @@
 {
   "name": "@biggora/makecommerce",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "description": "TypeScript SDK and NestJS adapter for MakeCommerce API.",
   "keywords": [
     "makecommerce",
