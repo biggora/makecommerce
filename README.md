@@ -1,6 +1,7 @@
 # @biggora/makecommerce
 
 [![npm version](https://img.shields.io/npm/v/@biggora/makecommerce.svg)](https://www.npmjs.com/package/@biggora/makecommerce)
+[![npm downloads](https://img.shields.io/npm/dw/%40biggora%2Fmakecommerce.svg)](https://www.npmjs.com/package/@biggora/makecommerce)
 [![Unit Tests](https://github.com/biggora/makecommerce/actions/workflows/unit-tests.yml/badge.svg)](https://github.com/biggora/makecommerce/actions/workflows/unit-tests.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
@@ -68,6 +69,20 @@ console.log(redirectUrl);
 
 `environment` defaults to `test`. Use `environment: 'live'` for `https://api.maksekeskus.ee`, or pass `baseUrl` for custom routing.
 
+## API Reference
+
+### Client options
+
+| Option | Type | Default | Description |
+| --- | --- | --- | --- |
+| `shopId` | `string` | required | MakeCommerce shop identifier. |
+| `secretKey` | `string` | required | MakeCommerce secret key. |
+| `environment` | `'test' \| 'live'` | `'test'` | Select the test or live API endpoint. |
+| `baseUrl` | `string` | environment endpoint | Override the API base URL. |
+| `timeoutMs` | `number` | `30000` | Request timeout in milliseconds. |
+
+The client exposes `shop`, `transactions`, and `refunds` resources, plus the typed low-level `request()` method.
+
 ## Webhook Notifications
 
 MakeCommerce sends transaction updates to the `notification_url` configured on the transaction. Parse the incoming body, then read the transaction from MakeCommerce before changing local order state.
@@ -89,6 +104,14 @@ export async function handleMakeCommerceNotification(body: { transaction?: strin
   return 'OK';
 }
 ```
+
+## Contributing
+
+Bug reports and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for bug-report details, pull-request expectations, code style, and validation commands.
+
+## License
+
+[MIT](LICENSE)
 
 ## Resources
 
