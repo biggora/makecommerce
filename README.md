@@ -80,6 +80,7 @@ console.log(redirectUrl);
 | `environment` | `'test' \| 'live'` | `'test'` | Select the test or live API endpoint. |
 | `baseUrl` | `string` | environment endpoint | Override the API base URL. |
 | `timeoutMs` | `number` | `30000` | Request timeout in milliseconds. |
+| `fetch` | `FetchLike` | `globalThis.fetch` | Optional custom fetch implementation. |
 
 The client exposes `shop`, `transactions`, and `refunds` resources, plus the typed low-level `request()` method.
 
