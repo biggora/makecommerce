@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Pinned transitive Vite to 8.3.7 to remediate GHSA-p4f5-76q4-ffq7.
+
 ## 1.0.7 - 2026-12-10
 
 - Remediated December development dependency vulnerabilities, including updates to source-map-js, Vite, Nano ID, and Vitest.
