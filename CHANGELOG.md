@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.9 - 2026-12-22
+
+- Synchronized development dependency ranges and lockfile metadata.
+
 ## 1.0.8 - 2026-12-17
 
 - Remediated the critical Vite development-server vulnerability and refreshed the dependency lockfile.
